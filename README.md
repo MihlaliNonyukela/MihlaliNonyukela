@@ -1,6 +1,6 @@
 ### Hi there, I'm **Mihlali**! 👋
 
-Full Stack Developer building with **C#/.NET**, **React**, and **Azure**. 
+Full Stack Developer building with **C#/.NET**, and  **React**
 ### 🛠️ Core Stack
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
